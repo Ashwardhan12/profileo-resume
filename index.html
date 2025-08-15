@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Meta -->
+  <meta name="description" content="Portfolio of Your Name — web developer / designer" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home"> VEERAASHWARDHAN</a>
+
+      <nav class="nav" aria-label="Main Navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="dark-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hello — I'm <span class="accent">VEERA ASHWARDHAN</span></h1>
+          <p class="lead">I build accessible, responsive web apps and beautiful UI. I enjoy working with modern JS frameworks, CSS, and performance-first UX.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn outline" href="assets/resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <!-- replace with your avatar or illustration -->
+          <img src="assets/avatar.png" alt="Your Name" class="avatar">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <h2>About</h2>
+      <div class="about-grid">
+        <p>Short intro: who you are, what you do, your tech stack (e.g., HTML, CSS, JS, React, Node). Keep 3–5 concise sentences.</p>
+
+        <ul class="skills">
+          <li>HTML & semantic markup</li>
+          <li>Responsive CSS & Grid/Flexbox</li>
+          <li>JavaScript (ES6+)</li>
+          <li>React / Next.js</li>
+          <li>Testing & accessibility</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+
+      <div class="projects-grid reveal">
+        <!-- Project card 1 -->
+        <article class="project-card">
+          <img src="assets/project1.png" alt="Project 1 screenshot">
+          <div class="card-body">
+            <h3>Project One</h3>
+            <p>Short tagline / tech used.</p>
+            <div class="card-actions">
+              <a class="btn small" href="https://github.com/yourname/project-one" target="_blank" rel="noopener">Code</a>
+              <button class="btn small outline open-modal" data-title="Project One" data-desc="Details about project one..." data-img="assets/project1.png">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project card 2 -->
+        <article class="project-card">
+          <img src="assets/project2.png" alt="Project 2 screenshot">
+          <div class="card-body">
+            <h3>Project Two</h3>
+            <p>Short tagline / tech used.</p>
+            <div class="card-actions">
+              <a class="btn small" href="https://github.com/yourname/project-two" target="_blank" rel="noopener">Code</a>
+              <button class="btn small outline open-modal" data-title="Project Two" data-desc="Details about project two..." data-img="assets/project2.png">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- add more cards... -->
+      </div>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume" class="section container reveal">
+      <h2>Resume</h2>
+      <p>Summary line about experience, location, availability.</p>
+      <a class="btn primary" href="assets/resume.pdf" target="_blank" rel="noopener">View / Download Resume (PDF)</a>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container reveal">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p>If you'd like to work together, email me at <a href="mailto:your.email@example.com">your.email@example.com</a> or use the simple form below.</p>
+          <p class="muted">You can also link your LinkedIn / Twitter / GitHub here.</p>
+        </div>
+
+        <form class="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required>
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required>
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+
+          <div>
+            <button class="btn primary" type="submit">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name — Built with ❤️ • <a href="https://github.com/yourname/portfolio" target="_blank" rel="noopener">Source</a></p>
+    </div>
+  </footer>
+
+  <!-- Project modal -->
+  <div id="projectModal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <img src="" alt="" id="modalImage">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <a class="btn" id="modalRepo" href="#" target="_blank" rel="noopener">View Repo</a>
+    </div>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
